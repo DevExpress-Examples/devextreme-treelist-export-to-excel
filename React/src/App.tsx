@@ -1,6 +1,6 @@
 import { useRef, useCallback, useMemo } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import TreeList, { Column, Toolbar, Item } from 'devextreme-react/tree-list';
 import { Workbook } from 'devextreme-exceljs-fork';
 import saveAs from 'file-saver';
