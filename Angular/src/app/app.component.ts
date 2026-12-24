@@ -12,6 +12,7 @@ import { DxTreeListModule } from 'devextreme-angular/ui/tree-list';
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss'],
+  providers: [Service],
 })
 export class AppComponent {
   @ViewChild('treeList', { static: false }) treeList!: DxTreeListComponent;
